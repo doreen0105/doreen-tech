@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="Free, practical technology and coding courses from DOREEN TECH.">
+  <title>DOREEN TECH — Learn tech, one step at a time</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-action="browse" aria-label="DOREEN TECH home"><span class="brand-mark">D</span><span>DOREEN <b>TECH</b></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-action="browse">Explore</button>
+      <button class="nav-link" data-action="learning" id="learning-nav" hidden>My learning</button>
+      <button class="nav-link" data-action="manage" id="manage-nav" hidden>Manage courses</button>
+    </nav>
+    <div class="account-actions" id="account-actions">
+      <button class="button button-quiet" data-action="open-auth">Sign in</button>
+      <button class="button button-primary" data-action="open-auth">Create account</button>
+    </div>
+  </header>
+
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <main id="main-view" class="main-view" tabindex="-1"></main>
+
+  <footer class="site-footer"><span class="brand-small">DOREEN TECH</span><span>Free courses. Practical skills. Progress that stays yours.</span></footer>
+
+  <dialog id="auth-dialog" class="auth-dialog">
+    <button class="dialog-close" type="button" data-action="close-auth" aria-label="Close">×</button>
+    <div class="dialog-heading"><span class="eyebrow">YOUR LEARNING STARTS HERE</span><h2 id="auth-title">Welcome back</h2><p id="auth-description">Sign in to pick up where you left off.</p></div>
+    <div class="auth-tabs"><button type="button" class="auth-tab selected" data-action="auth-mode" data-mode="signin">Sign in</button><button type="button" class="auth-tab" data-action="auth-mode" data-mode="signup">Create account</button></div>
+    <form id="auth-form">
+      <label id="name-field" hidden>Your name<input name="display_name" autocomplete="name" maxlength="80"></label>
+      <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required minlength="8"></label>
+      <button class="button button-primary button-wide" id="auth-submit" type="submit">Sign in</button>
+    </form>
+    <p class="fine-print">By continuing, you agree to use your account responsibly. Your progress is private to you.</p>
+  </dialog>
+</body>
+</html>
